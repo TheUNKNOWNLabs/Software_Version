@@ -1,13 +1,13 @@
 {
-  "version": "1.2.0",
-  "notes": "Automatic in-app updates, new license activation with a single code, direct Cloud API integration.",
-  "pub_date": "2026-10-06T11:48:18Z",
+  "version": "1.3.0",
+  "notes": "Release version 1.3.0",
+  "pub_date": "2026-12-16T13:13:26Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/TheUNKNOWNLabs/Software_Version/releases/download/v1.2.0/ThunderView_1.2.0_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSNEM5UjdrSzZvSmppdHZtdXFsN2J5UW10L0ZqSlg2VTVBTU43bElCNWFnUllqYnA3S2psNFNhNnFyVTZ3UXpPKzkxTzY3c0JYanh2dnduNnYzYlAyUWphS0xOcjExTXc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkxMjg3MjkwCWZpbGU6VGh1bmRlclZpZXdfMS4yLjBfeDY0LXNldHVwLmV4ZQpVTG81VlZhMzN3eVoyMzI2eU96cVJCSEZuUWRCNTB2ZDdEWXhiRlhtRG5OYktkVDAwRzZnZ1RwdFJEY0dLOVZnYlRnMHdwUHNPTkFCK214UVp6MzlDZz09Cg=="
+      "url": "https://github.com/TheUNKNOWNLabs/Software_Version/releases/download/v1.3.0/ThunderView_1.3.0_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSNEM5UjdrSzZvSnJLTU9jeU8xN09qZkp1WXhtcjdnekd3QUhlQ1k1Uzd0WHN5d1NDZ0htVDR5Yjh2MzQwcGx5SllRY3Q2OHRBK015NkNiOXNaWTJQbHdPTVhoaHUxcEFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDI2ODAwCWZpbGU6VGh1bmRlclZpZXdfMS4zLjBfeDY0LXNldHVwLmV4ZQpmQ2lIL240b2xWZVl6Ylg5YmltUiszbTAxM3RIckJaYVp0MDE0SzVYcWtodFNuTExpRnkrdUYyT2JVZTF6M0NRQ0tpUWYvL2xjalV0OW1sdmxNb1dEdz09Cg=="
     }
   },
-  "latest_version": "1.2.0",
-  "download_url": "https://github.com/TheUNKNOWNLabs/Software_Version/releases/download/v1.2.0/ThunderView_1.2.0_x64-setup.exe"
+  "latest_version": "1.3.0",
+  "download_url": "https://github.com/TheUNKNOWNLabs/Software_Version/releases/download/v1.3.0/ThunderView_1.3.0_x64-setup.exe"
 }
