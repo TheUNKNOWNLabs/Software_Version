@@ -1,11 +1,11 @@
 {
-  "version": "1.0.1",
-  "notes": "Release version 1.0.1",
-  "pub_date": "2026-12-16T16:39:46Z",
+  "version": "1.0.2",
+  "notes": "Hidden samples",
+  "pub_date": "2026-12-18T15:42:44Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/TheUNKNOWNLabs/Software_Version/releases/download/v1.0.1/Unknown.Network_1.0.1_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWk9lWFJ5ZzQ4amI4UEpGUmNJenlGd3IvUSsyTlhEWkJBczRIdUFFNjgzVEVPQlVkOFAwdC9nanhkYm5oejFxdFdaSnJiakdiS0pMcVpoWklEaWJuUzdJWitzczdXcHdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDM5MTczCWZpbGU6VW5rbm93biBOZXR3b3JrXzEuMC4xX3g2NC1zZXR1cC5leGUKZUhodGwwTTJZc3lRbUV0U3B2VWtJYU5VMkd3VUVJMCtzWkY5RlRqZ3JpWjF2MlBPUFlvWkVZK0RjcmlGcjhkMnFiejdTaDRSZEhiVkJzOXZhWnJ2Q1E9PQo="
+      "url": "https://github.com/TheUNKNOWNLabs/Software_Version/releases/download/v1.0.2/Unknown.Network_1.0.2_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWk9lWFJ5ZzQ4amU5cnRqVGg4ZXdHSGY1VHRLQmJqNm8wQ0llbDNLUzdRL0QzVURXRlFYOEROMzhaVXRrMk9RSmFZVVBqSHBGcWd1cVo2dGhKa0E4MlFiSVZlSm1vOHdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjA4NTU2CWZpbGU6VW5rbm93biBOZXR3b3JrXzEuMC4yX3g2NC1zZXR1cC5leGUKaHpCUTBqSGcxc25xUzc3SmRNTURLYTZITzhaS3psNnBlamd2OGZVNmdXQ1dRbmtLQVlFVkZ2V0Q5ZmRhNnd1NkFNUEFKUk4ySG9GaWZOaUJxSlh6RGc9PQo="
     }
   }
 }
