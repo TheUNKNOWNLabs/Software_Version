@@ -1,11 +1,11 @@
 {
-  "version": "1.1.0",
-  "notes": "languages and samples",
-  "pub_date": "2026-12-22T18:13:55Z",
+  "version": "1.1.1",
+  "notes": "Bug fixes: cloud connection, clearer licence error messages, and automatic renewal of lifetime licences.",
+  "pub_date": "2026-12-24T18:15:51Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/TheUNKNOWNLabs/Software_Version/releases/download/v1.1.0/Unknown.Network_1.1.0_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWk9lWFJ5ZzQ4aldJOUQxeWNTSFNwdXJ4clAyR0h2L2xYOElZTkpQUXE3MCtzR0tyVEFWRmJERHU1SmQyM29vWWVrOFUrRnN6ajdMRlhyb1NTK25YOGlqdVpGS1RQTUFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTYzMjI4CWZpbGU6VW5rbm93biBOZXR3b3JrXzEuMS4wX3g2NC1zZXR1cC5leGUKaGN5ZUw1NlpSUEJxdTVPditYazRvWWsyN3l0WVBiZzI5YldHWXkrMGRZR0xIR3ZIQ1o3K005MHA2TVBKVWUyRTdLRVhsRkdwMC85ZXFlKzlta24zQkE9PQo="
+      "url": "https://github.com/TheUNKNOWNLabs/Software_Version/releases/download/v1.1.1/Unknown.Network_1.1.1_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWk9lWFJ5ZzQ4amFRanlOdlhTY3VXU3R2cWFMMEc5eHNVV1M4aWg3RHdxcEhEemVENEY1REdsN2hFOTJXUHFVeXZoa0d2QW1HQzdsZTJDMFUzakFRZFJuTlMvTGk4MUFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTM2MTQyCWZpbGU6VW5rbm93biBOZXR3b3JrXzEuMS4xX3g2NC1zZXR1cC5leGUKQ0FvckJwakY5VjJ2a05pRS9paTNiMXljTlRhaUxoOEl4Vng0U3d2cVphR0FidU5aYXMxVXB2eVR2SjJISDh6M1Y4NVJBTzJibzJJOXh2b281UEdmQmc9PQo="
     }
   }
 }
