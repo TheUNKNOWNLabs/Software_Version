@@ -1,11 +1,11 @@
 {
-  "version": "1.1.1",
-  "notes": "Bug fixes: cloud connection, clearer licence error messages, and automatic renewal of lifetime licences.",
-  "pub_date": "2026-12-24T18:15:51Z",
+  "version": "1.2.0",
+  "notes": "German language, app crash logs.",
+  "pub_date": "2026-12-27T11:06:31Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/TheUNKNOWNLabs/Software_Version/releases/download/v1.1.1/Unknown.Network_1.1.1_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWk9lWFJ5ZzQ4amFRanlOdlhTY3VXU3R2cWFMMEc5eHNVV1M4aWg3RHdxcEhEemVENEY1REdsN2hFOTJXUHFVeXZoa0d2QW1HQzdsZTJDMFUzakFRZFJuTlMvTGk4MUFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTM2MTQyCWZpbGU6VW5rbm93biBOZXR3b3JrXzEuMS4xX3g2NC1zZXR1cC5leGUKQ0FvckJwakY5VjJ2a05pRS9paTNiMXljTlRhaUxoOEl4Vng0U3d2cVphR0FidU5aYXMxVXB2eVR2SjJISDh6M1Y4NVJBTzJibzJJOXh2b281UEdmQmc9PQo="
+      "url": "https://github.com/TheUNKNOWNLabs/Software_Version/releases/download/v1.2.0/Unknown.Network_1.2.0_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWk9lWFJ5ZzQ4alJMeGhUTEVFaDhFcUdQd1h2cVlqNytSNzhIell6QnVHcXcrZEV4Qi9sSGtUdGRxS0hEZ0xDSitVRElkc1NKWloyNnZYZ1dFbTlYV0hWUVQzSkNUVkFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzY5NTg0CWZpbGU6VW5rbm93biBOZXR3b3JrXzEuMi4wX3g2NC1zZXR1cC5leGUKbXQwbXpoc3JPVUZaSTVPK29HREV4TlY0M2x4TWo1dWtHZU1pREw4c2MxQSswWmZBTUhyYThaK0k5TTFJZk5iN25Qd2lOTFRSbElhQ01FYzllS3VZQ2c9PQo="
     }
   }
 }
